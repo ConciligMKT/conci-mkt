@@ -860,6 +860,25 @@ html.m .pp-load{width:76px}
 html.m .drow{grid-template-columns:1fr auto}html.m .drow .dname{grid-column:1/-1}
 @media (max-width:900px){.pace-grid{grid-template-columns:1fr}.pace-hol{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:14px}.pace-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sb-note{font-size:11.5px;margin:6px 4px 0}
+/* ===== v10 · kanban, lista, férias ===== */
+.kcard.drop-before{box-shadow:0 -3px 0 0 var(--blue)}
+.lane.drop-end .lane-body::after{content:'';display:block;height:3px;border-radius:3px;background:var(--blue);margin-top:4px}
+.tbl tr.grp-row td{background:var(--bg);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:9px 12px}
+.tbl tr.grp-row .dotc,.grp-line .dotc{display:inline-block;margin-right:6px;vertical-align:1px}
+.tbl tr.grp-row .n,.grp-line .n{font-weight:600;margin-left:4px;color:var(--ink)}
+.grp-line{grid-column:1/-1;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:6px 4px 0}
+.vacbanner{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 16px;padding:14px 16px;border-radius:20px;background:color-mix(in srgb,#189bb4 10%,var(--surface));border:1.5px solid color-mix(in srgb,#189bb4 35%,transparent)}
+.vb-ico{display:grid;place-items:center;width:40px;height:40px;border-radius:14px;background:var(--blue);color:#fff;flex:none}
+.dlg-list{display:flex;flex-direction:column;gap:8px}
+.dlg-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,260px);gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:14px}
+.dlg-t b{display:block;font-size:13.5px}.dlg-t small{font-size:12px}
+html.m .dlg-row{grid-template-columns:1fr}
+/* ===== v11 · avisos da coordenação ===== */
+.al-list{display:flex;flex-direction:column;gap:8px}
+.al-row{display:flex;gap:12px;align-items:flex-start;padding:12px 12px 12px 14px;border-radius:16px;background:color-mix(in srgb,var(--c) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--c) 25%,transparent);border-left:4px solid var(--c)}
+.al-ico{display:grid;place-items:center;width:32px;height:32px;border-radius:11px;background:var(--c);color:#fff;flex:none}
+.al-t{flex:1;min-width:0;line-height:1.35}.al-t b{display:block;font-size:14px}.al-t small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.al-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 </style>
 </head>
 <body data-url="https://script.google.com/macros/s/AKfycbznev09jBfwoqRBKzRnUDmTKx3tuK-2KoN_aFhHJhKCCi9UDYMPGHE3V4m2CqZ2OxKEBg/exec" data-central="central.html">
